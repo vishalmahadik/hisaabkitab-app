@@ -23,3 +23,8 @@ An offline-first personal finance & expense tracker Android app built with **Rea
 
 ## Download
 - **[Download Latest Android APK](https://github.com/vishalmahadik/hisaabkitab-app/releases/latest/download/HisaabKitab.apk)**
+
+## Source Code & Contact
+The full source code is kept private. Interested in the source code, collaboration, or a demo? Reach out:
+- **WhatsApp:** [+91 99758 47812](https://wa.me/919975847812)
+- **GitHub:** [@vishalmahadik](https://github.com/vishalmahadik)
